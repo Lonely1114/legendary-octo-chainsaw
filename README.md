@@ -7,6 +7,7 @@
 | 手册 | 内容 | 状态 |
 |---|---|---|
 | [krea2-manga](krea2-manga/) | Krea 2 本地出图 + 分格漫画全流程（含成人内容实战） | ✅ 已完成 |
+| [krea2-manga/09-离线整合包](krea2-manga/09-离线整合包.md) | 给无法联网的人做解压即用的整合包 | ✅ 已完成 |
 | _（待添加）_ | | |
 
 ## 使用方式
@@ -97,3 +98,4 @@
 - `krea2-turbo-reference-style.json` → **Route B：画风纹理**（FluxKontext + style LoRA）
 
 要角色一致性就用 A，要画风统一就用 B，别混着来。
+
