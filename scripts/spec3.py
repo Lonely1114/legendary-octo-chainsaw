@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """
 《雨夜的客人》—— 33 格完整规格（含镜头节奏）
 
@@ -252,11 +252,13 @@ P("06-3","06",(1024,1024),R_N,BG_MATTRESS,LIGHT,BODY_HU_NUDE,BODY_MAN,
                "Focus on her face, the join soft"),
   "Overwhelmed")
 P("06-4","06",(1024,1024),R_N,BG_MATTRESS,LIGHT,BODY_HU_NUDE,None,
-  "Extreme close-up on her pussy filling the frame, the labia majora parted and the pink inner labia clearly shown, thick white cum dripping out of her vaginal opening and pooling on the pale skin below",
+  "She lies on her back with her knees raised and parted wide after sex, her whole pussy visible in the frame, "
+  "thick white cum pooling in her vaginal opening and dripping down her perineum onto the sheets, "
+  "the labia majora still parted and puffy, the pink inner labia clearly shown",
   "",
-  camera_block("macro","directly above her hips looking down",
-               "Centred composition on her vulva",
-               None,"Focus locked on her opening, her thighs softly out of focus"),
+  camera_block("tele_sharp","directly above her hips looking down",
+               "Centred composition with her vulva in the middle of the frame, her inner thighs filling the sides",
+               None,"Focus on her vulva and the cum, her thighs softly out of focus"),
   "Spent, messy")
 P("06-5","06",(1024,1024),R_F,BG_MATTRESS,LIGHT,BODY_HU_NUDE,None,
   "Close on her face, her mouth open with her tongue held out flat, a thick rope of white cum lying across the flat of her tongue, a strand hanging from her lower lip to her chin",
@@ -292,13 +294,15 @@ P("07-3","07",(1024,700),R_N,BG_MATTRESS,LIGHT,BODY_HU_NUDE,BODY_MAN,
                "Her eyeline closed",
                None),
   "Safe, quiet")
-P("07-4","07",(1024,576),R_D,BG_DAWN,DAWN,None,None,
-  "The two of them asleep under a silk quilt on the mattress, the room cold and quiet at dawn",
+P("07-4","07",(1024,700),R_N,BG_DAWN,DAWN,BODY_HU_NUDE,BODY_MAN,
+  "They lie together on the mattress under a pale silk quilt pulled up over their hips, "
+  "the woman in front on her side with her back to his chest, the man's arm over her waist, "
+  "both asleep with their eyes closed and their faces turned toward the camera",
   "",
-  camera_block("wide_deep","from the far corner of the room at floor level",
-               "Asymmetrical composition with the mattress small in the lower right",
-               None,"Focus deep across the whole cold room"),
-  "Cold, still, finished")
+  camera_block("wide_mid","from the foot of the mattress at a low angle",
+               "Centred composition with the two of them in the middle third",
+               "Both eyelines closed","Focus deep enough to hold both faces"),
+  "Cold dawn, quiet, spent")
 
 
 def build_prompt(key):
@@ -323,3 +327,4 @@ if __name__ == "__main__":
             if v["cam"].startswith(("24mm" if name=="wide_deep" else "",)) or name in v["cam"][:40]:
                 lens_kinds.append(name); break
     print("镜头分布", dict(collections.Counter(lens_kinds)))
+
