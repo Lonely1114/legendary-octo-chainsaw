@@ -1,0 +1,5 @@
+﻿# 排除
+.DS_Store
+Thumbs.db
+*.pyc
+__pycache__/
